@@ -1,7 +1,10 @@
-<!-- Banner -->
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=175&color=0:0f172a,50:1e293b,100:0ea5e9&text=Rishabh%20Srivastava&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Backend%20%26%20GenAI%20Engineer%20%7C%20FastAPI%20%7C%20RAG%20%7C%20AWS%20%26%20Cloud%20Infra&descAlignY=60&descSize=15" />
-</p>
+<!-- Banner (Option B: Always-working HTML Banner) -->
+<div align="center" style="padding: 28px 16px; border-radius: 12px; background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #0ea5e9 100%);">
+  <h1 style="margin: 0; color: #ffffff; font-size: 34px;">Rishabh Srivastava</h1>
+  <p style="margin: 8px 0 0; color: #e2e8f0; font-size: 15px;">
+    Python Backend &amp; GenAI Engineer • FastAPI • RAG • AWS &amp; Cloud Infra
+  </p>
+</div>
 
 <!-- Quick Badges -->
 <p align="center">
@@ -79,7 +82,7 @@
 
 # 🧠 Contribution Graph
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ImRsrivastava&theme=tokyo-night" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ImRsrivastava&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
 ---
