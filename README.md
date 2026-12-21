@@ -1,10 +1,7 @@
-<!-- Banner (Option B: Always-working HTML Banner) -->
-<div align="center" style="padding: 28px 16px; border-radius: 12px; background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #0ea5e9 100%);">
-  <h1 style="margin: 0; color: #ffffff; font-size: 34px;">Rishabh Srivastava</h1>
-  <p style="margin: 8px 0 0; color: #e2e8f0; font-size: 15px;">
-    Python Backend &amp; GenAI Engineer • FastAPI • RAG • AWS &amp; Cloud Infra
-  </p>
-</div>
+<!-- Banner -->
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=160&color=0:1f2937,100:4b5563&text=Rishabh%20Srivastava&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=45" />
+</p>
 
 <!-- Quick Badges -->
 <p align="center">
@@ -80,12 +77,9 @@
   <img src="https://streak-stats.demolab.com?user=ImRsrivastava&theme=tokyonight" />
 </p>
 
-# 🧠 Contribution Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ImRsrivastava&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-</p>
+# 🧠 Contribution Graph:
+![](https://github-readme-activity-graph.vercel.app/graph?username=ImRsrivastava&theme=react-dark)
 
 ---
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=ImRsrivastava&icon=0&color=0" />
-</p>
+[![](https://visitcount.itsvg.in/api?id=ImRsrivastava&icon=0&color=0)](https://visitcount.itsvg.in)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
